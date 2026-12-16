@@ -1,0 +1,11 @@
+{
+  "status": "confirmed_from_acquisition",
+  "target_zone_axis": [1, 1, 0],
+  "alpha_deg": -3.08,
+  "beta_deg": 2.88,
+  "units": "degrees",
+  "scope": "Supplied Project 1.28 AlGaAs/GaAs FluCam tilt series",
+  "evidence": "The project owner confirmed from acquisition that this holder setting was on axis for the [110] target.",
+  "reference_image_ids": ["18bd26c5c7ca6d7a7cdc", "3a4410e7e6e3226c5b31"],
+  "flucam_band_indexing": "unverified"
+}

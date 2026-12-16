@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+runs/
+*.tif
+*.tiff
+*.zip
+!/TIF Files Known.zip
+!/TIF Files Unknown.zip

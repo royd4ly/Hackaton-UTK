@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "reviewer": "Codex visual pilot",
+  "images": {
+    "dca9bfdad542d4397048": {
+      "status": "provisional", "confidence": "low", "field": "bands_visible", "disk_center": [258, 257],
+      "reason": "Clearly visible left and right streaks. Family correspondence is unverified and their intersection lies far beyond the traced lengths.",
+      "bands": [{"centerline": [[223, 228], [218, 275]]}, {"centerline": [[278, 221], [295, 266]]}]
+    },
+    "2ce58676737fcefcf2d2": {
+      "status": "provisional", "confidence": "low", "field": "bands_visible", "disk_center": [258, 256],
+      "reason": "Outer oblique streaks can be marked. Matching them to the other beta frames requires indexing, and the intersection is far outside the traced lengths.",
+      "bands": [{"centerline": [[222, 220], [202, 258]]}, {"centerline": [[301, 222], [312, 263]]}]
+    },
+    "80b52286cf97df017826": {
+      "status": "provisional", "confidence": "low", "field": "bands_visible", "disk_center": [258, 256],
+      "reason": "Oblique left streak and nearly vertical right streak are visible. Their family correspondence is unverified.",
+      "bands": [{"centerline": [[231, 223], [216, 250]]}, {"centerline": [[297, 231], [297, 278]]}]
+    },
+    "29c8943bb5d491cd0e59": {
+      "status": "provisional", "confidence": "low", "field": "bands_visible", "disk_center": [258, 256],
+      "reason": "Same two provisional features as the matched repeat. Band families are unverified.",
+      "bands": [{"centerline": [[231, 223], [216, 251]]}, {"centerline": [[297, 231], [298, 277]]}]
+    },
+    "f902eec1adcd31c8f771": {
+      "status": "provisional", "confidence": "low", "field": "bands_visible", "disk_center": [259, 257],
+      "reason": "Oblique streaks on both sides of the bright core are visible. Their indexing is unresolved.",
+      "bands": [{"centerline": [[225, 227], [215, 252]]}, {"centerline": [[275, 219], [297, 244]]}]
+    },
+    "1c814024cf54039b55b2": {
+      "status": "ambiguous", "confidence": "low", "field": "bands_visible", "disk_center": [258, 257],
+      "reason": "Several overlapping streaks blend into the bright core. No defensible pair was selected in the pilot.", "bands": []
+    },
+    "18bd26c5c7ca6d7a7cdc": {
+      "status": "ambiguous", "confidence": "low", "field": "cutoff", "disk_center": [258, 256],
+      "reason": "Acquisition-confirmed reference with a circular edge. FluCam band correspondence is unresolved.", "bands": []
+    },
+    "3a4410e7e6e3226c5b31": {
+      "status": "ambiguous", "confidence": "low", "field": "unclear", "disk_center": [257, 256],
+      "reason": "Repeat at the acquisition-confirmed reference setting. Faint rays beyond the bright core are difficult to match to indexed families.", "bands": []
+    },
+    "85280c5ee728a4aa2926": {
+      "status": "ambiguous", "confidence": "low", "field": "bands_visible", "disk_center": [258, 257],
+      "reason": "Overlapping and curving features below the disk make straight centerline correspondence ambiguous.", "bands": []
+    },
+    "43deafb3cfd82ee91c9c": {
+      "status": "ambiguous", "confidence": "low", "field": "cutoff", "disk_center": [258, 256],
+      "reason": "A circular cutoff truncates oblique streaks. Matching to the wider-field repeat needs review.", "bands": []
+    },
+    "2f35ef1459f7229c4a11": {
+      "status": "provisional", "confidence": "low", "field": "bands_visible", "disk_center": [258, 256],
+      "reason": "Two off-core diagonal streaks demonstrate tracing on the wider-field repeat. Their intersection is unindexed.",
+      "bands": [{"centerline": [[211, 279], [245, 298]]}, {"centerline": [[311, 269], [288, 292]]}]
+    },
+    "ce3a7b83d9e6fb9f8229": {
+      "status": "ambiguous", "confidence": "low", "field": "bands_visible", "disk_center": [258, 257],
+      "reason": "Oblique features are visible but their family correspondence is unresolved.", "bands": []
+    },
+    "75ed0168a4f7cd6212a4": {
+      "status": "ambiguous", "confidence": "low", "field": "cutoff", "disk_center": [258, 256],
+      "reason": "Circular cutoff and diffuse pattern. No candidate band pair selected.", "bands": []
+    },
+    "bb33abaaccc9e8331c44": {
+      "status": "ambiguous", "confidence": "low", "field": "unclear", "disk_center": [258, 256],
+      "reason": "Diffuse pattern with faint outer rays. No candidate band pair selected.", "bands": []
+    },
+    "b67244ae1625bb718e2f": {
+      "status": "ambiguous", "confidence": "low", "field": "bands_visible", "disk_center": [258, 256],
+      "reason": "Oblique features are visible across the disk and beyond it. Their correspondence is unresolved.", "bands": []
+    },
+    "a0a5183012fc971b5d06": {
+      "status": "ambiguous", "confidence": "low", "field": "bands_visible", "disk_center": [258, 256],
+      "reason": "Bright streaks are visible below the disk. No indexed pair selected.", "bands": []
+    },
+    "0240fa4a34fb2ec04516": {
+      "status": "ambiguous", "confidence": "low", "field": "bands_visible", "disk_center": [258, 256],
+      "reason": "Several lower streaks curve across the available trace spans. No indexed pair selected.", "bands": []
+    },
+    "ca98f3075f6aa87f77be": {
+      "status": "ambiguous", "confidence": "low", "field": "bands_visible", "disk_center": [258, 257],
+      "reason": "Several strong streaks are visible. No independently matched pair selected.", "bands": []
+    }
+  }
+}

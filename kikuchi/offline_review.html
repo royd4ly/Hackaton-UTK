@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FluCam on-axis image review</title>
+  <style>
+    :root { color-scheme: light; font: 15px/1.5 system-ui, sans-serif; color: #162733; background: #f1f5f7; }
+    * { box-sizing: border-box; }
+    body { max-width: 1180px; margin: 0 auto; padding: 2rem 1.1rem; }
+    h1 { margin: 0 0 .4rem; font-size: clamp(1.65rem, 4vw, 2.3rem); line-height: 1.13; }
+    h2 { margin: 0 0 .5rem; font-size: 1.25rem; }
+    p { margin: .4rem 0 .9rem; }
+    a { color: #175e8c; }
+    header { display: flex; flex-wrap: wrap; gap: .7rem 1.6rem; align-items: center; justify-content: space-between; margin-bottom: 1.2rem; }
+    .intro { margin: 0; color: #3c5260; }
+    section { margin: 1rem 0; }
+    .panel { border: 1px solid #cdd9df; border-radius: 7px; background: #fff; padding: 1rem; }
+    .examples { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; }
+    .examples a { background: #101c27; border-radius: 6px; text-align: center; overflow: hidden; }
+    .examples img { display: block; width: min(100%, 432px); height: auto; margin-inline: auto; }
+    .table-wrap { overflow-x: auto; }
+    table { border-collapse: collapse; width: 100%; text-align: left; }
+    th, td { padding: .55rem .65rem; vertical-align: top; border-bottom: 1px solid #e1e9ee; }
+    thead { background: #e8f0f4; }
+    th { font-weight: 650; }
+    td { font-variant-numeric: tabular-nums; }
+    .rank { font-weight: 700; }
+    .reference { display: inline-block; margin-left: .55rem; color: #286952; font-weight: 650; }
+    .links { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: .9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>FluCam on-axis image review</h1>
+      <p class="intro">$count frames reviewed · $ranked_count ranked · $abstained_count abstentions</p>
+    </div>
+  </header>
+  <main>
+    $reference
+    $examples
+    <section class="panel" aria-labelledby="ranking-heading">
+      <h2 id="ranking-heading">Frame ranking</h2>
+      <p>Ranks come from FluCam pixels. Recorded settings are shown for comparison when available. Amber crosses in ranked overlays mark proposed band intersections.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Rank</th><th>Frame and overlay</th><th>Recorded (α, β)</th><th>Odd contrast</th><th>Crossing offset</th><th>Review finding</th></tr></thead>
+          <tbody>$frame_rows</tbody>
+        </table>
+      </div>
+      <nav class="links" aria-label="Machine-readable outputs">
+        <a href="ranked_frames.csv">Ranked frames CSV</a>
+        <a href="review.json">Review JSON</a>
+      </nav>
+    </section>
+    $issues
+  </main>
+</body>
+</html>
