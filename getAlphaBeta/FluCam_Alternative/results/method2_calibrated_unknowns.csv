@@ -1,0 +1,15 @@
+id,method,source,status,extended,alpha_hat,beta_hat,delta_alpha,delta_beta
+060b6403c88c24a0f99e,Original,missing,missing crossing,,,,,
+6567364ba529a99f0fcb,Original,missing,missing crossing,,,,,
+060b6403c88c24a0f99e,Original + Relaxed,Relaxed,unverified pole,3.0,3.0603600300558353,7.123293321379217,-6.140360030055835,-4.243293321379217
+6567364ba529a99f0fcb,Original + Relaxed,missing,missing crossing,,,,,
+060b6403c88c24a0f99e,Original + Han,Han,unverified pole,3.0,1.8127183538039953,8.205007397119939,-4.892718353803995,-5.325007397119939
+6567364ba529a99f0fcb,Original + Han,missing,missing crossing,,,,,
+060b6403c88c24a0f99e,Original + Cattaneo RMS,missing,missing crossing,,,,,
+6567364ba529a99f0fcb,Original + Cattaneo RMS,missing,missing crossing,,,,,
+060b6403c88c24a0f99e,Relaxed,Relaxed,unverified pole,3.0,2.9853691438044354,7.229811106169302,-6.0653691438044355,-4.349811106169302
+6567364ba529a99f0fcb,Relaxed,missing,missing crossing,,,,,
+060b6403c88c24a0f99e,Han,Han,unverified pole,3.0,1.9692423011795697,7.899698565228226,-5.04924230117957,-5.019698565228226
+6567364ba529a99f0fcb,Han,missing,missing crossing,,,,,
+060b6403c88c24a0f99e,Cattaneo RMS,missing,missing crossing,,,,,
+6567364ba529a99f0fcb,Cattaneo RMS,missing,missing crossing,,,,,

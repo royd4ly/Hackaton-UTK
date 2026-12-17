@@ -1,0 +1,41 @@
+id,file,search,lines,all_peaks,considered
+060b6403c88c24a0f99e,FluCam CCD UNKNOW,Han,5,5,5
+060b6403c88c24a0f99e,FluCam CCD UNKNOW,Expanded Han,5,5,5
+6567364ba529a99f0fcb,FluCam CCD UNKNOWN,Han,0,0,0
+6567364ba529a99f0fcb,FluCam CCD UNKNOWN,Expanded Han,0,0,0
+3a4410e7e6e3226c5b31,FluCam CCD -308 +288 no HAADF,Han,6,3,3
+3a4410e7e6e3226c5b31,FluCam CCD -308 +288 no HAADF,Expanded Han,6,3,3
+18bd26c5c7ca6d7a7cdc,FluCam CCD -308 +288,Han,0,0,0
+18bd26c5c7ca6d7a7cdc,FluCam CCD -308 +288,Expanded Han,0,0,0
+bb33abaaccc9e8331c44,FluCam CCD -267 +183 no haadf,Han,8,5,5
+bb33abaaccc9e8331c44,FluCam CCD -267 +183 no haadf,Expanded Han,9,4,4
+0240fa4a34fb2ec04516,FluCam CCD +075 +214,Han,8,5,5
+0240fa4a34fb2ec04516,FluCam CCD +075 +214,Expanded Han,11,13,13
+ca98f3075f6aa87f77be,FluCam CCD +134 +202,Han,8,10,5
+ca98f3075f6aa87f77be,FluCam CCD +134 +202,Expanded Han,10,16,16
+2f35ef1459f7229c4a11,FluCam CCD -077 +288 no haadf,Han,7,6,5
+2f35ef1459f7229c4a11,FluCam CCD -077 +288 no haadf,Expanded Han,7,6,6
+43deafb3cfd82ee91c9c,FluCam CCD -077 +288,Han,0,0,0
+43deafb3cfd82ee91c9c,FluCam CCD -077 +288,Expanded Han,0,0,0
+a0a5183012fc971b5d06,FluCam CCD -082 +329,Han,8,9,5
+a0a5183012fc971b5d06,FluCam CCD -082 +329,Expanded Han,10,11,11
+b67244ae1625bb718e2f,FluCam CCD -162+202,Han,6,8,5
+b67244ae1625bb718e2f,FluCam CCD -162+202,Expanded Han,6,8,8
+85280c5ee728a4aa2926,FluCam CCD -185 +288 no haadf,Han,5,3,3
+85280c5ee728a4aa2926,FluCam CCD -185 +288 no haadf,Expanded Han,5,3,3
+75ed0168a4f7cd6212a4,FluCam CCD -267 +183,Han,0,0,0
+75ed0168a4f7cd6212a4,FluCam CCD -267 +183,Expanded Han,0,0,0
+1c814024cf54039b55b2,FluCam CCD -387 +288,Han,4,4,4
+1c814024cf54039b55b2,FluCam CCD -387 +288,Expanded Han,4,4,4
+ce3a7b83d9e6fb9f8229,FluCam CCD -518 +329,Han,8,10,5
+ce3a7b83d9e6fb9f8229,FluCam CCD -518 +329,Expanded Han,9,12,12
+dca9bfdad542d4397048,FluCam CCD -791 +288 no haadf,Han,7,10,5
+dca9bfdad542d4397048,FluCam CCD -791 +288 no haadf,Expanded Han,7,10,10
+2ce58676737fcefcf2d2,FluCam CCD -791 +302,Han,7,10,5
+2ce58676737fcefcf2d2,FluCam CCD -791 +302,Expanded Han,7,10,10
+80b52286cf97df017826,FluCam CCD -791 +329 ,Han,6,6,5
+80b52286cf97df017826,FluCam CCD -791 +329 ,Expanded Han,6,6,6
+29c8943bb5d491cd0e59,FluCam CCD -791 +329 no haadf,Han,5,6,5
+29c8943bb5d491cd0e59,FluCam CCD -791 +329 no haadf,Expanded Han,5,6,6
+f902eec1adcd31c8f771,FluCam CCD-526 +288,Han,4,1,1
+f902eec1adcd31c8f771,FluCam CCD-526 +288,Expanded Han,4,1,1
